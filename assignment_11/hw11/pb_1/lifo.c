@@ -30,7 +30,6 @@ void deleteLifo(lifo q){
     }
     free(q->data);
     free(q);
-    
 }
 
 //returns whether q is empty -- 1 = Ture 0 = false
